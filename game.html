@@ -1,8 +1,9 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Bolbol · The Candle Chase</title><link rel="stylesheet" href="style.css"></head>
-<body data-screen="loading">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Bolbol · The Candle Chase</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="poster-screen.css"></head>
+<body data-screen="poster">
 <canvas id="game" aria-label="Bolbol's candle-shop platform adventure"></canvas>
-<div id="loading" data-mable-loading><div class="eyebrow">ÉCLAT CHANDELLES • A LITTLE ADVENTURE</div><h1>A knight’s work<br>is never done.</h1><p id="loadMessage">Waking Bolbol and lighting the shop…</p><button id="retry" hidden>Try again</button></div>
+<section id="posterScreen" aria-label="Bolbol — The Candle Chase"><img src="assets/derived/bolbol-poster.webp" alt="Bolbol — The Candle Chase"><button id="play" type="button">▶ Play</button></section>
+<div id="loading" data-mable-loading hidden><div class="eyebrow">ÉCLAT CHANDELLES • A LITTLE ADVENTURE</div><h1>A knight’s work<br>is never done.</h1><p id="loadMessage">Waking Bolbol and lighting the shop…</p><button id="retry" hidden>Try again</button></div>
 <section data-screen="title" id="title" hidden><div class="title-copy"><div class="eyebrow">ÉCLAT CHANDELLES PRESENTS</div><h1>Bolbol<span>The Candle Chase</span></h1><p>Six stages. Eighteen unique treasures.<br>Coins, candle sparks, and one fluffy knight.</p><button id="start">Let’s chase <span>→</span></button><p class="touch-instructions">Hold ← / → to move · Space to jump · Fire to shoot</p><p class="controls"><kbd>A</kbd> <kbd>D</kbd> or arrows to move <br><kbd>Space</kbd> to jump · <kbd>F</kbd> to fire</p><button id="devlog" class="text-button" hidden>What’s new</button></div><div class="hero-caption">SIR BOLBOL<br><span>Knight of the green collar</span></div></section>
 <header id="hud" hidden><div class="brand">Bolbol <span id="levelLabel">1 / 6 · THE CANDLE SHOP</span></div><div id="counter">0 / 3 treasures</div><div id="coinCounter" aria-label="Coins">● 0</div><button id="pause">Pause <span>Esc</span></button><button id="mute" aria-label="Toggle sound">Sound on</button></header>
 <div id="hint" hidden>Follow the runaway treasures. Jump between the shelves!</div>

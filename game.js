@@ -150,7 +150,8 @@ function draw(){ctx.clearRect(0,-viewOffset/viewScale,W,innerHeight/viewScale);i
  const vign=ctx.createLinearGradient(0,640,0,720);vign.addColorStop(0,'#f8e8cf00');vign.addColorStop(1,'#f8e8cfee');rr(0,640,W,80,0,vign);
 }
 function loop(ts){let dt=Math.min((ts-last)/1000||0,.05);last=ts;if(loaded){let n=Math.max(1,Math.ceil(dt/(1/120)));for(let i=0;i<n;i++)step(dt/n)}draw();window.mableTuningFrame?.();requestAnimationFrame(loop)}requestAnimationFrame(loop);
-async function boot(){try{
+async function boot(){const minimumLoadingEndsAt=performance.now()+8000;try{
+ $('#loading').hidden=false;document.body.dataset.screen='loading';
  $('#retry').hidden=true;$('#loadMessage').textContent='Waking Bolbol and lighting the shop…';
  [defs,manifest]=await Promise.all([fetch('game-params.json').then(r=>r.json()),fetch('game-assets.json').then(r=>r.json())]);
  await Promise.all(Object.entries(manifest.images).map(async([id,url])=>{images[id]=await loadImage(url)}));
@@ -160,9 +161,11 @@ async function boot(){try{
  names.push(...manifest.products.map(p=>p.name));if(manifest.shot){shotSound=new Audio(assetUrl(manifest.shot));shotSound.volume=.35}
  for(let i=0;i<names.length;i++)$('#winProducts').append(productImage(i,true));
  if(window.MableDevlog?.available){$('#devlog').hidden=false;$('#devlog').textContent=`What’s new${window.MableDevlog.unseen>0?' •':''}`;$('#devlog').onclick=()=>window.MableDevlog.open()}
+ await new Promise(resolve=>setTimeout(resolve,Math.max(0,minimumLoadingEndsAt-performance.now())));
  loaded=true;reset();$('#loading').hidden=true;setMode('title');$('#title').dataset.gameReady='true';canvas.dataset.gameReady='true';window.mableTuningReady?.();
- }catch(err){$('#loadMessage').textContent=`${err.message} Please try again.`;$('#retry').hidden=false}}
-$('#retry').onclick=boot;boot();
+ }catch(err){await new Promise(resolve=>setTimeout(resolve,Math.max(0,minimumLoadingEndsAt-performance.now())));$('#loadMessage').textContent=`${err.message} Please try again.`;$('#retry').hidden=false}}
+$('#play').onclick=()=>{$('#posterScreen').hidden=true;boot()};
+$('#retry').onclick=boot;
 // Read-only state supports reproducible input-driven verification.
 window.bolbolState=()=>({mode,level:levelIndex+1,levelName:LEVELS[levelIndex].name,platforms:platforms.map(p=>({...p})),enemies:enemies.map(e=>({...e})),goal:{...stage.goal},ammo,shotCount,zaps,coins:coins.map(c=>({...c})),powerups:powerups.map(p=>({...p})),shots:shots.map(b=>({...b})),bankedCoins,stomps,hits,player:{...player},products:products.map(p=>({...p})),jumps,falls,restarts,cam,animations:Object.fromEntries(Object.entries(animations).map(([k,a])=>[k,a.meta])),music:music?{paused:music.paused,currentTime:music.currentTime,muted:music.muted}:null});
 
