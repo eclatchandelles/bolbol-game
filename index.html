@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Bolbol · The Candle Chase</title><link rel="stylesheet" href="style.css"></head>
+<body data-screen="loading">
+<canvas id="game" aria-label="Bolbol's candle-shop platform adventure"></canvas>
+<div id="loading" data-mable-loading><div class="eyebrow">ÉCLAT CHANDELLES • A LITTLE ADVENTURE</div><h1>A knight’s work<br>is never done.</h1><p id="loadMessage">Waking Bolbol and lighting the shop…</p><button id="retry" hidden>Try again</button></div>
+<section data-screen="title" id="title" hidden><div class="title-copy"><div class="eyebrow">ÉCLAT CHANDELLES PRESENTS</div><h1>Bolbol<span>The Candle Chase</span></h1><p>Six stages. Eighteen unique treasures.<br>Coins, candle sparks, and one fluffy knight.</p><button id="start">Let’s chase <span>→</span></button><p class="touch-instructions">Hold ← / → to move · Space to jump · Fire to shoot</p><p class="controls"><kbd>A</kbd> <kbd>D</kbd> or arrows to move <br><kbd>Space</kbd> to jump · <kbd>F</kbd> to fire</p><button id="devlog" class="text-button" hidden>What’s new</button></div><div class="hero-caption">SIR BOLBOL<br><span>Knight of the green collar</span></div></section>
+<header id="hud" hidden><div class="brand">Bolbol <span id="levelLabel">1 / 6 · THE CANDLE SHOP</span></div><div id="counter">0 / 3 treasures</div><div id="coinCounter" aria-label="Coins">● 0</div><button id="pause">Pause <span>Esc</span></button><button id="mute" aria-label="Toggle sound">Sound on</button></header>
+<div id="hint" hidden>Follow the runaway treasures. Jump between the shelves!</div>
+<div id="toast" role="status"></div>
+<div id="powerStatus"></div><div id="collection" hidden></div>
+<nav id="touchControls" aria-label="Game controls" hidden>
+ <div class="move-buttons"><button id="touchLeft" data-action="left" aria-label="Move left">←</button><button id="touchRight" data-action="right" aria-label="Move right">→</button></div>
+ <button id="touchFire" data-action="fire" aria-label="Fire">✦ <span>Fire</span></button>
+ <button id="touchJump" data-action="jump" aria-label="Jump (Space)">↑ <span>Space</span></button>
+</nav>
+<section id="pausePanel" class="overlay" hidden><div class="paper"><div class="eyebrow">A LITTLE CATNAP</div><h2>Catch your breath.</h2><p id="pauseDescription">Your treasures are safe.</p><button id="resume">Keep chasing →</button><button id="restart" class="secondary">Retry this level</button></div></section>
+<section id="levelComplete" class="overlay" hidden><div class="paper"><div class="eyebrow" id="clearEyebrow">LEVEL COMPLETE</div><h2 id="clearTitle">A fine chase!</h2><p id="clearSummary"></p><div id="stageTrail" aria-label="Level progress"></div><p id="nextTip"></p><button id="nextLevel">Next level →</button><button id="replayLevel" class="secondary">Replay this level</button></div></section>
+<section id="win" class="overlay" hidden><div class="paper"><div class="eyebrow">A PURRFECT LITTLE QUEST</div><h2>A true cat knight.</h2><p>All six levels cleared. All 18 treasures rescued.<br>Rest well, Sir Bolbol.</p><p id="finalCoins"></p><div id="winProducts"></div><button id="again">Play all six again →</button></div></section>
+<script type="module" src="game.js"></script></body></html>

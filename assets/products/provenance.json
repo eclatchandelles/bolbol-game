@@ -1,0 +1,56 @@
+[
+  {
+    "src": "/web/image/product.product/3/image_1024/%5BAV-DAB-100%5D%20ours%20et%20bulle?unique=7ccb87d",
+    "srcset": "/web/image/product.product/3/image_128/%5BAV-DAB-100%5D%20ours%20et%20bulle?unique=7ccb87d 128w, /web/image/product.product/3/image_256/%5BAV-DAB-100%5D%20ours%20et%20bulle?unique=7ccb87d 256w, /web/image/product.product/3/image_512/%5BAV-DAB-100%5D%20ours%20et%20bulle?unique=7ccb87d 512w, /web/image/product.product/3/image_1024/%5BAV-DAB-100%5D%20ours%20et%20bulle?unique=7ccb87d 1024w",
+    "class": "img img-fluid oe_product_image_img h-100 w-100",
+    "alt": "[AV-DAB-100] ours et bulle",
+    "loading": "lazy",
+    "source": "https://eclat-chandelles.odoo.com/web/image/product.product/3/image_256/%5BAV-DAB-100%5D%20ours%20et%20bulle?unique=7ccb87d",
+    "file": "assets/products/0.webp"
+  },
+  {
+    "src": "/web/image/product.product/4/image_1024/%5BAV-MINI-BOU-106%5D%20mini%20bouquet?unique=15f49c6",
+    "srcset": "/web/image/product.product/4/image_128/%5BAV-MINI-BOU-106%5D%20mini%20bouquet?unique=15f49c6 128w, /web/image/product.product/4/image_256/%5BAV-MINI-BOU-106%5D%20mini%20bouquet?unique=15f49c6 256w, /web/image/product.product/4/image_512/%5BAV-MINI-BOU-106%5D%20mini%20bouquet?unique=15f49c6 512w, /web/image/product.product/4/image_1024/%5BAV-MINI-BOU-106%5D%20mini%20bouquet?unique=15f49c6 1024w",
+    "class": "img img-fluid oe_product_image_img h-100 w-100",
+    "alt": "[AV-MINI-BOU-106] mini bouquet",
+    "loading": "lazy",
+    "source": "https://eclat-chandelles.odoo.com/web/image/product.product/4/image_256/%5BAV-MINI-BOU-106%5D%20mini%20bouquet?unique=15f49c6",
+    "file": "assets/products/1.webp"
+  },
+  {
+    "src": "/web/image/product.product/67/image_1024/Rose%20%28Rose%20%28Pink%29%29?unique=2ee36b8",
+    "srcset": "/web/image/product.product/67/image_128/Rose%20%28Rose%20%28Pink%29%29?unique=2ee36b8 128w, /web/image/product.product/67/image_256/Rose%20%28Rose%20%28Pink%29%29?unique=2ee36b8 256w, /web/image/product.product/67/image_512/Rose%20%28Rose%20%28Pink%29%29?unique=2ee36b8 512w, /web/image/product.product/67/image_1024/Rose%20%28Rose%20%28Pink%29%29?unique=2ee36b8 1024w",
+    "class": "img img-fluid oe_product_image_img h-100 w-100",
+    "alt": "Rose (Rose (Pink))",
+    "loading": "lazy",
+    "source": "https://eclat-chandelles.odoo.com/web/image/product.product/67/image_256/Rose%20%28Rose%20%28Pink%29%29?unique=2ee36b8",
+    "file": "assets/products/2.webp"
+  },
+  {
+    "src": "/web/image/product.product/18/image_1024/Bouquet%20de%20tulipes?unique=f35f8b4",
+    "srcset": "/web/image/product.product/18/image_128/Bouquet%20de%20tulipes?unique=f35f8b4 128w, /web/image/product.product/18/image_256/Bouquet%20de%20tulipes?unique=f35f8b4 256w, /web/image/product.product/18/image_512/Bouquet%20de%20tulipes?unique=f35f8b4 512w, /web/image/product.product/18/image_1024/Bouquet%20de%20tulipes?unique=f35f8b4 1024w",
+    "class": "img img-fluid oe_product_image_img h-100 w-100",
+    "alt": "Bouquet de tulipes",
+    "loading": "lazy",
+    "source": "https://eclat-chandelles.odoo.com/web/image/product.product/18/image_256/Bouquet%20de%20tulipes?unique=f35f8b4",
+    "file": "assets/products/3.webp"
+  },
+  {
+    "src": "/web/image/product.product/22/image_1024/Chocolat%20chaud?unique=fb3be35",
+    "srcset": "/web/image/product.product/22/image_128/Chocolat%20chaud?unique=fb3be35 128w, /web/image/product.product/22/image_256/Chocolat%20chaud?unique=fb3be35 256w, /web/image/product.product/22/image_512/Chocolat%20chaud?unique=fb3be35 512w, /web/image/product.product/22/image_1024/Chocolat%20chaud?unique=fb3be35 1024w",
+    "class": "img img-fluid oe_product_image_img h-100 w-100",
+    "alt": "Chocolat chaud",
+    "loading": "lazy",
+    "source": "https://eclat-chandelles.odoo.com/web/image/product.product/22/image_256/Chocolat%20chaud?unique=fb3be35",
+    "file": "assets/products/4.webp"
+  },
+  {
+    "src": "/web/image/product.product/24/image_1024/mini%20aquarium?unique=5e87746",
+    "srcset": "/web/image/product.product/24/image_128/mini%20aquarium?unique=5e87746 128w, /web/image/product.product/24/image_256/mini%20aquarium?unique=5e87746 256w, /web/image/product.product/24/image_512/mini%20aquarium?unique=5e87746 512w, /web/image/product.product/24/image_1024/mini%20aquarium?unique=5e87746 1024w",
+    "class": "img img-fluid oe_product_image_img h-100 w-100",
+    "alt": "mini aquarium",
+    "loading": "lazy",
+    "source": "https://eclat-chandelles.odoo.com/web/image/product.product/24/image_256/mini%20aquarium?unique=5e87746",
+    "file": "assets/products/5.webp"
+  }
+]

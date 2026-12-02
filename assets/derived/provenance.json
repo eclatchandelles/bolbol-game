@@ -1,0 +1,6 @@
+{
+  "source": "assets/media/10e36252e4d7821427885cc1084e6d2cf21b1f9ecda9b3f8bad92c7da1a02a8c/bramble_clean_breathe.webp",
+  "sourceId": "bramble_clean_breathe",
+  "operation": "Local red artifact mask and neighborhood interpolation in lower chest only",
+  "script": "src/tools/clean-idle.py"
+}

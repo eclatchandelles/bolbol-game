@@ -1,0 +1,176 @@
+{
+  "images": {
+    "background": "assets/media/f095993b2038f569f13ab62d409575b52e5e31ad9467a3a032254211f6e0ada8/asset.webp",
+    "idle": "assets/derived/bramble-idle.png",
+    "run": "assets/media/a1f327e675f7554182364b25f1f0cdfd7cbdb9747b539d1fa7f43504c6597a7d/bramble_run.webp",
+    "jump": "assets/media/2d16be1c7b5efa7857aa2b814f8987809c092c0ccee6749c6596b5e120c2bd84/bramble_jump.webp",
+    "product0": "assets/products/catalog-0.webp",
+    "product1": "assets/products/catalog-1.webp",
+    "product2": "assets/products/catalog-2.webp",
+    "product3": "assets/products/catalog-3.webp",
+    "product4": "assets/products/catalog-4.webp",
+    "product5": "assets/products/catalog-5.webp",
+    "product6": "assets/products/catalog-6.webp",
+    "product7": "assets/products/catalog-7.webp",
+    "product8": "assets/products/catalog-8.webp",
+    "product9": "assets/products/catalog-9.webp",
+    "product10": "assets/products/catalog-10.webp",
+    "product11": "assets/products/catalog-11.webp",
+    "product12": "assets/products/catalog-12.webp",
+    "product13": "assets/products/catalog-13.webp",
+    "product14": "assets/products/catalog-14.webp",
+    "product15": "assets/products/catalog-15.webp",
+    "product16": "assets/products/catalog-16.webp",
+    "product17": "assets/products/catalog-17.webp"
+  },
+  "animations": {
+    "idle": {
+      "columns": 4,
+      "fps": 12,
+      "frameHeight": 256,
+      "frameWidth": 309,
+      "frames": 12,
+      "loop": true,
+      "rows": 3,
+      "spriteGeometry": {
+        "pivot": {
+          "x": 167.31063829787234,
+          "y": 253.37021276595743
+        },
+        "pixelsPerUnit": 256.0,
+        "version": 1
+      }
+    },
+    "run": {
+      "columns": 4,
+      "fps": 24,
+      "frameHeight": 229,
+      "frameWidth": 320,
+      "frames": 12,
+      "loop": true,
+      "rows": 3,
+      "spriteGeometry": {
+        "pivot": {
+          "x": 163.8815028901734,
+          "y": 222.33236994219652
+        },
+        "pixelsPerUnit": 216.4508670520231,
+        "version": 1
+      }
+    },
+    "jump": {
+      "columns": 4,
+      "fps": 12,
+      "frameHeight": 288,
+      "frameWidth": 320,
+      "frames": 12,
+      "loop": false,
+      "rows": 3,
+      "spriteGeometry": {
+        "pivot": {
+          "x": 153.86865671641792,
+          "y": 284.7492537313433
+        },
+        "pixelsPerUnit": 224.02985074626864,
+        "version": 1
+      }
+    }
+  },
+  "music": "assets/media/c999f373ea2a24007409426799634a88b11c82bf06f343014fbded30d6df6862/bramble_music.m2a",
+  "chime": "assets/media/105bf87d250867a6b185693f2aa95caf852ee78d60ff91497b9cf0c60d7d7590/bramble_chime.m2a",
+  "bounce": "assets/media/61fdde6d0dec4b844a4fabd2e1abe3e9ae578ec3206ee73259d9d51ae12ecd5d/bolbol_bounce.m2a",
+  "retry": "assets/media/94adfb2567c3a40ef726b004e34b6d75251a5a7e0a514f807defe6cc721ccf86/bolbol_retry.m2a",
+  "products": [
+    {
+      "name": "ours et bulle",
+      "image": "assets/products/catalog-0.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/3/image_256/%5BAV-DAB-100%5D%20ours%20et%20bulle?unique=7ccb87d"
+    },
+    {
+      "name": "mini bouquet",
+      "image": "assets/products/catalog-1.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/4/image_256/%5BAV-MINI-BOU-106%5D%20mini%20bouquet?unique=15f49c6"
+    },
+    {
+      "name": "vase grande taille",
+      "image": "assets/products/catalog-2.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/5/image_256/%5BAV-VASE-107%5D%20vase%20grande%20taille?unique=fd2c2a3"
+    },
+    {
+      "name": "Rose (Rose (Pink))",
+      "image": "assets/products/catalog-3.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/67/image_256/Rose%20%28Rose%20%28Pink%29%29?unique=2ee36b8"
+    },
+    {
+      "name": "bouquet de Rose (rouge)",
+      "image": "assets/products/catalog-4.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/10/image_256/%5BAV-bouq-rouge-103%5D%20bouquet%20de%20Rose%20%28rouge%29?unique=69d1ffe"
+    },
+    {
+      "name": "Bole de fleurs",
+      "image": "assets/products/catalog-5.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/15/image_256/%5BBOU-Fleu-123%5D%20Bole%20de%20fleurs?unique=70b7cae"
+    },
+    {
+      "name": "Set gypse avec mab5ra",
+      "image": "assets/products/catalog-6.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/16/image_256/Set%20gypse%20avec%20mab5ra?unique=3bec89e"
+    },
+    {
+      "name": "fleur",
+      "image": "assets/products/catalog-7.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/17/image_256/fleur?unique=6f5e507"
+    },
+    {
+      "name": "Bouquet de tulipes",
+      "image": "assets/products/catalog-8.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/18/image_256/Bouquet%20de%20tulipes?unique=f35f8b4"
+    },
+    {
+      "name": "Set en gypse doree",
+      "image": "assets/products/catalog-9.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/19/image_256/%5BGYP-DO-10%5D%20Set%20en%20gypse%20doree?unique=267b71d"
+    },
+    {
+      "name": "bole de fleur",
+      "image": "assets/products/catalog-10.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/20/image_256/bole%20de%20fleur?unique=3efdddd"
+    },
+    {
+      "name": "Mini panier",
+      "image": "assets/products/catalog-11.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/21/image_256/Mini%20panier?unique=be7bc46"
+    },
+    {
+      "name": "Chocolat chaud",
+      "image": "assets/products/catalog-12.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/22/image_256/Chocolat%20chaud?unique=fb3be35"
+    },
+    {
+      "name": "fleurs decoration",
+      "image": "assets/products/catalog-13.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/23/image_256/fleurs%20decoration?unique=bb6b778"
+    },
+    {
+      "name": "mini aquarium",
+      "image": "assets/products/catalog-14.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/24/image_256/mini%20aquarium?unique=5e87746"
+    },
+    {
+      "name": "ours bombon",
+      "image": "assets/products/catalog-15.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/26/image_256/ours%20bombon?unique=a69cded"
+    },
+    {
+      "name": "vase piece unique",
+      "image": "assets/products/catalog-16.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/27/image_256/vase%20piece%20unique?unique=e682983"
+    },
+    {
+      "name": "Carte Merci & Bougie Marguerite",
+      "image": "assets/products/catalog-17.webp",
+      "source": "https://eclat-chandelles.odoo.com/web/image/product.product/68/image_256/Carte%20Merci%20%26%20Bougie%20Marguerite?unique=58936c4"
+    }
+  ],
+  "shot": "assets/media/047d650047e3ac41b6ed289afc0f1181288310d5780c7e2de81f395b1e4c004d/bolbol_spark_shot.m2a"
+}
